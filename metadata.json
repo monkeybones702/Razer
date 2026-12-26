@@ -1,0 +1,6 @@
+{
+  "name": "ChromaOTG-Mesh",
+  "description": "Interactive Razer Chroma USB OTG HID lighting workbench, 90-byte frame inspector, layer compositor, Wire Proxy relay, and full-tool ZIP bundle exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
